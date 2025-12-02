@@ -1,0 +1,16 @@
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\bin\Debug\net8.0-windows\ToDo.exe
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\bin\Debug\net8.0-windows\ToDo.deps.json
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\bin\Debug\net8.0-windows\ToDo.runtimeconfig.json
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\bin\Debug\net8.0-windows\ToDo.dll
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\bin\Debug\net8.0-windows\ToDo.pdb
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\obj\Debug\net8.0-windows\ToDo.Form1.resources
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\obj\Debug\net8.0-windows\ToDo.csproj.GenerateResource.cache
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\obj\Debug\net8.0-windows\ToDo.GeneratedMSBuildEditorConfig.editorconfig
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\obj\Debug\net8.0-windows\ToDo.AssemblyInfoInputs.cache
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\obj\Debug\net8.0-windows\ToDo.AssemblyInfo.cs
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\obj\Debug\net8.0-windows\ToDo.csproj.CoreCompileInputs.cache
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\obj\Debug\net8.0-windows\ToDo.dll
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\obj\Debug\net8.0-windows\refint\ToDo.dll
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\obj\Debug\net8.0-windows\ToDo.pdb
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\obj\Debug\net8.0-windows\ToDo.genruntimeconfig.cache
+D:\BMU(3-cu kurs)\C#(Windows_form)\ToDo\ToDo\obj\Debug\net8.0-windows\ref\ToDo.dll
